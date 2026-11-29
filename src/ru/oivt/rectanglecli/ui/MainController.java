@@ -56,4 +56,26 @@ public class MainController {
             resultLabel.setText(String.format(Locale.US, "Диагональ d = %.2f", d));
         }
     }
+    @FXML
+    private void onCircumscribedCircle() {
+        Rectangle rect = getRectangleFromFields();
+        if (rect != null) {
+            double d = rect.diagonal();
+            double c = Math.PI * d;
+            resultLabel.setText(String.format(Locale.US, "Длина описанной окружности C = %.2f", c));
+        }
+    }
+
+    @FXML
+    private void onInscribedCircle() {
+        Rectangle rect = getRectangleFromFields();
+        if (rect != null) {
+            if (rect.isSquare()) {
+                double r = rect.inscribedCircleRadius();
+                resultLabel.setText(String.format(Locale.US, "Радиус вписанной окружности r = %.2f", r));
+            } else {
+                resultLabel.setText("Вписанная окружность существует только для квадрата");
+            }
+        }
+    }
 }

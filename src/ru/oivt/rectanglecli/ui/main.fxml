@@ -23,6 +23,8 @@
         <Button text="Периметр" onAction="#onPerimeter"/>
         <Button text="Площадь" onAction="#onArea"/>
         <Button text="Диагональ" onAction="#onDiagonal"/>
+        <Button text="Опис. окружность" onAction="#onCircumscribedCircle"/>
+        <Button text="Впис. окружность" onAction="#onInscribedCircle"/>
     </HBox>
     <Label fx:id="resultLabel" text="Результат: —" wrapText="true"/>
 </VBox>
